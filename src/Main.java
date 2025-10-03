@@ -112,7 +112,8 @@ public class Main {
 
                 horario = sc.nextLine();
 
-                if (!horario.equals("05:00") && !horario.equals("11:00") && !horario.equals("17:00") && !horario.equals("23:00")) {
+                if (!horario.equals("05:00") && !horario.equals("11:00") && !horario.equals("17:00")
+                        && !horario.equals("23:00")) {
                     System.out.print("Horário não disponível\n");
 
                 } else {
@@ -166,7 +167,7 @@ public class Main {
             default:
                 System.out.println("Digite um código válido");
                 return;
-        } 
+        }
 
 
         if (idade >= 18 && idade <= 59) {
